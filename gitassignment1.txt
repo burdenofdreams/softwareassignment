@@ -3,3 +3,4 @@ git merge <branch name>
 git commit -m "Commit message"
 git push origin <branch name>
 git pull origin <branch name>
+this is a new line
